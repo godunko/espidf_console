@@ -1,4 +1,5 @@
 name = "espidf_console"
+website = "https://github.com/godunko/espidf_console"
 description = "Ada/ESP-IDF Console Binding"
 version = "0.1.0-dev"
 
